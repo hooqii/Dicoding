@@ -14,11 +14,11 @@ A simple Flutter application that displays a list of Pokemon. This project was c
 
 | Splash Screen | Welcome Screen | Home Screen (List) |
 |---|---|---|
-| <img src="assets/screenshots/ss_1.jpg" width="200"> | <img src="assets/screenshots/ss_2.jpg" width="200"> | <img src="assets/screenshots/ss_3.jpg" width="200"> |
+| <img src="assets/screenshots/ss_6.jpg" width="200"> | <img src="assets/screenshots/ss_5.jpg" width="200"> | <img src="assets/screenshots/ss_3.jpg" width="200"> |
 
 | Home Screen (Grid) | Gacha Screen | Detail Screen |
 |---|---|---|
-| <img src="assets/screenshots/ss_4.jpg" width="200"> | <img src="assets/screenshots/ss_5.jpg" width="200"> | <img src="assets/screenshots/ss_6.jpg" width="200"> |
+| <img src="assets/screenshots/ss_2.jpg" width="200"> | <img src="assets/screenshots/ss_1.jpg" width="200"> | <img src="assets/screenshots/ss_4.jpg" width="200"> |
 
 ## How to Install and Run
 
